@@ -37,7 +37,7 @@
   [
     "judgment-05",
     "pdf",
-    "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/documents/aor_notice_circular/60.pdf"
+    "https://api.sci.gov.in/supremecourt/2017/28027/28027_2017_3_1501_20088_Judgement_29-Jan-2020.pdf"
   ],
   [
     "judgment-06",
@@ -48,5 +48,30 @@
     "direction-01",
     "pdf",
     "https://delhihighcourt.nic.in/files/2026-05/notifications-and-practice-directions/practice_direction_183_dated_26.05.pdf"
+  ],
+  [
+    "judgment-07",
+    "pdf",
+    "https://api.sci.gov.in/supremecourt/2020/8936/8936_2020_39_1501_24488_Judgement_26-Oct-2020.pdf"
+  ],
+  [
+    "judgment-08",
+    "pdf",
+    "https://api.sci.gov.in/supremecourt/2025/44465/44465_2025_5_1501_71414_Judgement_19-May-2026.pdf"
+  ],
+  [
+    "judgment-09",
+    "pdf",
+    "https://api.sci.gov.in/supremecourt/2013/18545/18545_2013_9_2_55018_Order_23-Aug-2024.pdf"
+  ],
+  [
+    "statute-uapa",
+    "pdf",
+    "https://www.indiacode.nic.in/bitstream/123456789/1470/3/A1967-37.pdf"
+  ],
+  [
+    "statute-pocso",
+    "pdf",
+    "https://www.indiacode.nic.in/bitstream/123456789/2079/1/AA2012-32.pdf"
   ]
 ]
