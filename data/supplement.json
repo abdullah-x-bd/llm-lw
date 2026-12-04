@@ -67,7 +67,7 @@
   [
     "statute-uapa",
     "pdf",
-    "https://www.mha.gov.in/sites/default/files/A1967-37.pdf"
+    "https://home.wb.gov.in/public/assets/frontend/pdf/uapa_act_1967.pdf"
   ],
   [
     "statute-pocso",
@@ -108,5 +108,10 @@
     "rules-uapa-sanction",
     "pdf",
     "https://nia.mha.gov.in/en/secure-pdf/generate/3739"
+  ],
+  [
+    "amendment-uapa-2019",
+    "pdf",
+    "https://egazette.gov.in/WriteReadData/2019/210355.pdf"
   ]
 ]
