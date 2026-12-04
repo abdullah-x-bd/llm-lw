@@ -16,36 +16,42 @@
     "id": "bns",
     "kind": "pdf",
     "url": "https://mha.gov.in/files/documents/250883_english01042024.pdf",
-    "authority": "MHA"
+    "authority": "MHA",
+    "section_max": 358
   },
   {
     "id": "bnss",
     "kind": "pdf",
     "url": "https://mha.gov.in/files/documents/250884_2english_01042024.pdf",
-    "authority": "MHA"
+    "authority": "MHA",
+    "section_max": 531
   },
   {
     "id": "bsa",
     "kind": "pdf",
     "url": "https://mha.gov.in/files/documents/250882_english_01042024_0.pdf",
-    "authority": "MHA"
+    "authority": "MHA",
+    "section_max": 170
   },
   {
     "id": "ipc",
     "kind": "pdf",
     "url": "https://mha.gov.in/files/acts_rules_documets/IPC1860.pdf",
-    "authority": "MHA"
+    "authority": "MHA",
+    "section_max": 511
   },
   {
     "id": "crpc",
     "kind": "pdf",
     "url": "https://mha.gov.in/files/acts_rules_documets/ccp1973.pdf",
-    "authority": "MHA"
+    "authority": "MHA",
+    "section_max": 484
   },
   {
     "id": "iea",
     "kind": "pdf",
-    "url": "https://www.indiacode.nic.in/bitstream/123456789/6819/1/indian_evidence_act_1872.pdf",
-    "authority": "India Code"
+    "url": "https://www.indiacode.nic.in/repealedfileopen?rfilename=A1872-1.pdf",
+    "authority": "India Code",
+    "section_max": 167
   }
 ]
