@@ -72,6 +72,26 @@
   [
     "statute-pocso",
     "pdf",
-    "https://www.indiacode.nic.in/bitstream/123456789/2079/1/AA2012-32.pdf"
+    "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_13_14_00005_201232_1517807323686&filename=a2012-32.pdf&type=actfile"
+  ],
+  [
+    "statute-ndps",
+    "pdf",
+    "https://www.cbn.gov.in/pdf/NDPS_Act_and_Rules_1985-%28updated_2025%29.pdf"
+  ],
+  [
+    "statute-pmla",
+    "pdf",
+    "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_2_2_00035_200315_1517807326550&filename=a2003-15.pdf&type=actfile"
+  ],
+  [
+    "statute-scst",
+    "pdf",
+    "https://www.indiacode.nic.in/bitstream/123456789/1920/1/a1989-33.pdf"
+  ],
+  [
+    "schedule-bnss",
+    "html",
+    "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ScheduleBNSS.html"
   ]
 ]
