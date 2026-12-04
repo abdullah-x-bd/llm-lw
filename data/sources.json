@@ -1,0 +1,51 @@
+[
+  {
+    "id": "constitution-json",
+    "kind": "json",
+    "url": "https://huggingface.co/datasets/GSMS-B/constitution-of-india-json/resolve/main/CONSTITUTION_DATASET.json",
+    "authority": "GSMS-B, CC BY 4.0; candidate",
+    "expected_articles": 506
+  },
+  {
+    "id": "constitution-official",
+    "kind": "pdf",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf",
+    "authority": "Legislative Department"
+  },
+  {
+    "id": "bns",
+    "kind": "pdf",
+    "url": "https://mha.gov.in/files/documents/250883_english01042024.pdf",
+    "authority": "MHA"
+  },
+  {
+    "id": "bnss",
+    "kind": "pdf",
+    "url": "https://mha.gov.in/files/documents/250884_2english_01042024.pdf",
+    "authority": "MHA"
+  },
+  {
+    "id": "bsa",
+    "kind": "pdf",
+    "url": "https://mha.gov.in/files/documents/250882_english_01042024_0.pdf",
+    "authority": "MHA"
+  },
+  {
+    "id": "ipc",
+    "kind": "pdf",
+    "url": "https://mha.gov.in/files/acts_rules_documets/IPC1860.pdf",
+    "authority": "MHA"
+  },
+  {
+    "id": "crpc",
+    "kind": "pdf",
+    "url": "https://mha.gov.in/files/acts_rules_documets/ccp1973.pdf",
+    "authority": "MHA"
+  },
+  {
+    "id": "iea",
+    "kind": "pdf",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/6819/1/indian_evidence_act_1872.pdf",
+    "authority": "India Code"
+  }
+]
