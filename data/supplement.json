@@ -1,0 +1,37 @@
+[
+  [
+    "crosswalk-a",
+    "html",
+    "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/SectionTableBNS.html"
+  ],
+  [
+    "crosswalk-b",
+    "html",
+    "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/SectionTableBNSS.html"
+  ],
+  [
+    "crosswalk-c",
+    "html",
+    "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/SectionTableBSA.html"
+  ],
+  [
+    "judgment-01",
+    "pdf",
+    "https://api.sci.gov.in/judgment/judis/40960.pdf"
+  ],
+  [
+    "judgment-02",
+    "pdf",
+    "https://api.sci.gov.in/supremecourt/2022/6350/6350_2022_8_22_46663_Judgement_29-Aug-2023.pdf"
+  ],
+  [
+    "judgment-03",
+    "pdf",
+    "https://api.sci.gov.in/supremecourt/2020/21987/21987_2020_36_1501_25106_Judgement_17-Dec-2020.pdf"
+  ],
+  [
+    "judgment-04",
+    "pdf",
+    "https://api.sci.gov.in/supremecourt/2018/46616/46616_2018_1_1501_59928_Judgement_27-Feb-2025.pdf"
+  ]
+]
