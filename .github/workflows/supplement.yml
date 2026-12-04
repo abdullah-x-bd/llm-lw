@@ -1,0 +1,24 @@
+name: Supplemental snapshot
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'data/supplement.json'
+      - 'supplement.py'
+      - '.github/workflows/supplement.yml'
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: python3 supplement.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: supplemental-snapshot
+          path: supplement/
+          retention-days: 7
