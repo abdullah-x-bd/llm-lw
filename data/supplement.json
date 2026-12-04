@@ -17,7 +17,7 @@
   [
     "judgment-01",
     "pdf",
-    "https://api.sci.gov.in/judgment/judis/40960.pdf"
+    "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/documents/aor_notice_circular/31.pdf"
   ],
   [
     "judgment-02",
@@ -33,5 +33,20 @@
     "judgment-04",
     "pdf",
     "https://api.sci.gov.in/supremecourt/2018/46616/46616_2018_1_1501_59928_Judgement_27-Feb-2025.pdf"
+  ],
+  [
+    "judgment-05",
+    "pdf",
+    "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/documents/aor_notice_circular/60.pdf"
+  ],
+  [
+    "judgment-06",
+    "pdf",
+    "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/documents/aor_notice_circular/11.pdf"
+  ],
+  [
+    "direction-01",
+    "pdf",
+    "https://delhihighcourt.nic.in/files/2026-05/notifications-and-practice-directions/practice_direction_183_dated_26.05.pdf"
   ]
 ]
