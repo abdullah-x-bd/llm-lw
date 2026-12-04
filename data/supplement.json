@@ -67,7 +67,7 @@
   [
     "statute-uapa",
     "pdf",
-    "https://home.wb.gov.in/public/assets/frontend/pdf/uapa_act_1967.pdf"
+    "https://cpahmedabad.gujarat.gov.in/Upload/ACT_KAYD88_202004122032.pdf"
   ],
   [
     "statute-pocso",
@@ -113,5 +113,15 @@
     "amendment-uapa-2019",
     "pdf",
     "https://egazette.gov.in/WriteReadData/2019/210355.pdf"
+  ],
+  [
+    "statute-scst-current-candidate",
+    "pdf",
+    "https://cdnbbsr.s3waas.gov.in/s37a682bd8cdd0f8f3073cef72198d6caa/uploads/2025/06/20250612515388454.pdf"
+  ],
+  [
+    "statute-uapa-alternate",
+    "pdf",
+    "https://megpolice.gov.in/sites/default/files/Unlawful_Activities%28Prevention%29_Act-1967_%2837of1967%29.pdf"
   ]
 ]
